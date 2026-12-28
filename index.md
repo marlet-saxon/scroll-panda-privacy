@@ -1,8 +1,8 @@
 # Scroll Panda Privacy Policy
 
-_Last updated: 28 November 2026_
+_Last updated: 28 December 2026_
 
-Scroll Panda ("the app", "we") is made by **Josh Elliott**. This policy explains what the app accesses, why, and where it goes. Questions or requests: **scrollpanda.app@gmail.com**.
+This is the privacy policy for the Android app **Scroll Panda** ("the app", "we"). It explains what the app accesses, why, and where it goes. Questions or requests: **scrollpanda.app@gmail.com**.
 
 ## The short version
 
