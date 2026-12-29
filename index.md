@@ -1,6 +1,6 @@
 # Scroll Panda Privacy Policy
 
-_Last updated: 28 December 2026_
+_Last updated: 29 December 2026_
 
 This is the privacy policy for the Android app **Scroll Panda** ("the app", "we"). It explains what the app accesses, why, and where it goes. Questions or requests: **scrollpanda.app@gmail.com**.
 
@@ -26,13 +26,13 @@ The Accessibility Service never reads what you type, your messages, photos or po
 
 **Crash reports (always on)**, through Google Firebase Crashlytics: details of the crash, the app version, device model, Android version, and a random installation ID. Used only to find and fix bugs. Kept for 90 days.
 
-**Usage stats (only if you opt in)**, through Google Firebase Analytics: events such as which onboarding screen you reached, which pace you chose, check-in answers, relief use, notification taps and outfit purchases, plus a random app instance ID, device model, Android version and approximate country. These never include which apps you use, how long you use them, whether you met your goals, or anything inside other apps. Used to improve the app. Kept for up to 14 months. You can turn this off any time in Settings > Privacy.
+**Usage stats (only if you opt in)**, through Google Firebase Analytics: events such as which onboarding screen you reached, which pace you chose, check-in answers, relief use, notification taps and outfit purchases, plus a random app instance ID, device model, Android version and approximate location (worked out from your internet address, not GPS) and, if you subscribe, which plan you bought and its price. These never include which apps you use, how long you use them, whether you met your goals, or anything inside other apps. Used to improve the app. Kept for up to 14 months. You can turn this off any time in Settings > Privacy.
 
 **Remote settings**: the app downloads settings (such as coin amounts) from Google Firebase Remote Config. This sends a random installation ID, not personal data.
 
 **Fonts**: the first time it needs them, the app downloads its fonts from Google Fonts. As with any download, Google receives your IP address. Nothing about you or your use of the app is sent with the request.
 
-**Purchases** are handled entirely by Google Play. We never see your payment details.
+**Purchases**: Google Play handles payment, and we never see your payment details. If you turn on usage stats, they include which plan you bought and its price (see "Usage stats" above).
 
 ## Service providers
 
