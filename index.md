@@ -1,14 +1,14 @@
-# Nudge Panda Privacy Policy
+# Scroll Panda Privacy Policy
 
-_Last updated: 30 December 2026_
+_Last updated: 29 December 2026_
 
-This is the privacy policy for the Android app **Nudge Panda** (previously called Scroll Panda) ("the app", "we"). It explains what the app accesses, why, and where it goes. Questions or requests: **scrollpanda.app@gmail.com**.
+This is the privacy policy for the Android app **Scroll Panda** ("the app", "we"). It explains what the app accesses, why, and where it goes. Questions or requests: **scrollpanda.app@gmail.com**.
 
 ## The short version
 
 - What you do on your phone stays on your phone. We never see which apps you use, for how long, or anything inside them.
 - Crash reports are sent to us automatically so we can fix bugs.
-- Anonymous usage stats are sent only if you turn on "Help improve Nudge Panda".
+- Anonymous usage stats are sent only if you turn on "Help improve Scroll Panda".
 - We don't sell data, show ads, or share data with anyone except the service providers named below.
 
 ## What the app accesses on your phone (never leaves it)
@@ -50,7 +50,7 @@ The app has no accounts, so there is no account to delete.
 
 ## Children
 
-Nudge Panda isn't directed at children under 13.
+Scroll Panda isn't directed at children under 13.
 
 ## Changes
 
